@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  font-family: 'Fira Sans', sans-serif;
+  font-style: normal;
+}
+
+.navigation-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 100px;
+}
+.logo {
+  padding-left: 10px;
+}
+.search-bar {
+  flex: 1;
+  margin: 100px;
+  display: flex;
+}
+.search-bar input {
+  padding: 5px;
+  margin: 5px;
+  flex: 1;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 17px;
+  border: 1px solid gray;
+}
+.more-settings {
+  display: flex;
+  gap: 30px;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.navigation-bar .navigation-link {
+  text-decoration: none;
+  color: black;
+  border: 1px solid black;
+  display: flex;
+  padding: 10px;
+  gap: 5px;
+  margin: 5px;
+}
+.user {
+  display: flex;
+  gap: 15px;
+}
+.user-account {
+  display: flex;
+  border: 1px solid black;
+  padding: 15px;
+  gap: 5px;
+}
+.search-bar button {
+  background: #4a78ae;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.user button {
+  background: #ff4d4d;
+  border: none;
+  padding: 20px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}

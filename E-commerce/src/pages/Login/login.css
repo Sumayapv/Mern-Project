@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+}
+.login-container {
+  background-color: white;
+  color: #090446;
+  position: absolute;
+  top: 100px;
+  right: 200px;
+}
+.login-container h2 {
+  font-size: 50px;
+  font-weight: bold;
+}
+.login-container p {
+  font-size: 20px;
+  font-weight: light;
+}
+.login-page {
+  overflow: hidden;
+  height: 100vh;
+  font-family: 'Fira Sans', sans-serif;
+  font-style: normal;
+}
+.ellipse {
+  position: relative;
+  height: 120%;
+  width: 50%;
+  top: -20px;
+}
+.login-image {
+  position: absolute;
+  height: 100%;
+  left: 20px;
+}
+.login-input {
+  margin: 60px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 500px;
+}
+.login-input input {
+  background-color: #cecdda;
+  border: none;
+  border-radius: 5px;
+  height: 50px;
+  width: 100%;
+  font-size: larger;
+  color: rgb(29, 28, 28);
+}
+.login-register {
+  display: flex;
+  gap: 10px;
+}
+.login-register p {
+  margin: 5px;
+}
+.login-container .navigation-link {
+  color: #090446;
+  font-size: larger;
+  font-weight: bold;
+  margin: 5px 0;
+}

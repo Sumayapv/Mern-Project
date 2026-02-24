@@ -1,0 +1,62 @@
+.signup-page {
+  overflow: hidden;
+  height: 100vh;
+  font-family: 'Fira Sans', sans-serif;
+  font-style: normal;
+}
+.signup-container {
+  background-color: white;
+  color: #090446;
+  position: absolute;
+  top: 80px;
+  left: 200px;
+}
+.signup-container h2 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-top: -20px;
+}
+.signup-container p {
+  font-size: 20px;
+  font-weight: light;
+}
+.ellipse2 {
+  position: relative;
+  height: 110%;
+  width: 40%;
+  top: -10px;
+  right: -60%;
+}
+.signup-image {
+  position: absolute;
+  height: 80%;
+  right: 50px;
+  top: 90px;
+}
+.signup-input {
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 500px;
+}
+.signup-input input {
+  background-color: #cecdda;
+  border: none;
+  border-radius: 5px;
+  height: 50px;
+  width: 100%;
+}
+.signup-login {
+  display: flex;
+  gap: 10px;
+}
+.signup-login p {
+  margin: 20px 10px;
+}
+.signup-container .navigation-link {
+  color: #090446;
+  font-size: larger;
+  font-weight: bold;
+  margin: 5px 0;
+}

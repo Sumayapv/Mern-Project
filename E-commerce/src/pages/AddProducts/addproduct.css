@@ -1,0 +1,68 @@
+.add-product {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding: 40px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.add-product .container {
+  background: #fff;
+  width: 600px;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.add-product .title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.add-product .title p {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.add-product-input {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-product-input p {
+  margin: 0;
+  font-weight: 500;
+  color: #444;
+}
+
+.add-product-input input,
+.add-product-input select {
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.3s ease;
+  font-size: 15px;
+}
+
+.ant-upload-list {
+  margin-top: 8px;
+}
+
+.add-product .my-button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background: #1677ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
